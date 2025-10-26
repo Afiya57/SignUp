@@ -1,0 +1,44 @@
+.signup-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #ccc;
+  background: white;
+  text-align: center;
+}
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.password-wrapper input {
+  width: 100%;
+  padding: 10px;
+  padding-right: 35px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #444;
+}
+button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background-color: #45a049;
+}
